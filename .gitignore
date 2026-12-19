@@ -1,0 +1,32 @@
+# 依赖与构建产物（npm ci / npm run build 可重建）
+node_modules/
+dist/
+
+# 日志与临时文件
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# 本地 AI 工作区记录（只属于本机）
+.workbuddy/
+
+# QA 探针输出（可重跑生成）
+scripts/qa/logs/
+
+# 验收截图默认不进仓库；仅白名单保留 README / 交付用到的预览图
+# 完整截图可用 `node scripts/level-preview.mjs` 与各 e2e 脚本重新生成
+shots/*
+!shots/menu-1440.png
+!shots/e2e-online-03-host-ready.png
+!shots/e2e-online-play-02-host-win.png
+!shots/e2e-online-play-03-guest-win.png
+!shots/e2e-online-play-04-l2-host.png
+!shots/fp-l1-locked.png
+!shots/fp-l1-moved.png
+!shots/fp-l4-host.png
+!shots/fp-l5-host.png
+!shots/fp-l6-host.png
+!shots/fp-l6-locked.png
+!shots/fp-menu-800.png
